@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="weather-container">
+        <!-- Animated Background -->
+        <div class="weather-bg" id="weatherBg">
+            <!-- Snow Animation -->
+            <div class="snow" id="snow"></div>
+            <!-- Rain Animation -->
+            <div class="rain" id="rain"></div>
+            <!-- Clouds Animation -->
+            <div class="clouds" id="clouds">
+                <div class="cloud cloud1"></div>
+                <div class="cloud cloud2"></div>
+                <div class="cloud cloud3"></div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="app-container">
+            <h1 class="app-title">Weather App</h1>
+            
+            <!-- Search Section -->
+            <div class="search-container">
+                <input type="text" id="cityInput" placeholder="Enter city name..." class="city-input">
+                <button id="searchBtn" class="search-btn">Search</button>
+                <button id="locationBtn" class="location-btn">📍 My Location</button>
+            </div>
+
+            <!-- Weather Display -->
+            <div class="weather-info" id="weatherInfo">
+                <div class="current-weather">
+                    <div class="weather-icon-container">
+                        <img id="weatherIcon" src="" alt="Weather Icon" class="weather-icon">
+                    </div>
+                    <div class="weather-details">
+                        <h2 id="cityName" class="city-name">City Name</h2>
+                        <p id="temperature" class="temperature">0°C</p>
+                        <p id="description" class="description">Weather Description</p>
+                    </div>
+                </div>
+
+                <div class="weather-stats">
+                    <div class="stat">
+                        <span class="stat-label">Feels Like</span>
+                        <span id="feelsLike" class="stat-value">0°C</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Humidity</span>
+                        <span id="humidity" class="stat-value">0%</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Wind Speed</span>
+                        <span id="windSpeed" class="stat-value">0 m/s</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Pressure</span>
+                        <span id="pressure" class="stat-value">0 hPa</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loading -->
+            <div class="loading" id="loading">
+                <div class="loading-spinner"></div>
+                <p>Fetching weather data...</p>
+            </div>
+
+            <!-- Error Message -->
+            <div class="error" id="error">
+                <p>City not found. Please try again.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<datalist id="cityList"></datalist>
+<input list="cityList" … id="cityInput" …>
